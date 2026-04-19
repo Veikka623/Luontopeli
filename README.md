@@ -1,0 +1,1 @@
+Viikot 1-7 toteutettu ilman Google Play-julkaisua tai lisäominaisuuksia
